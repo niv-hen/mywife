@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>My Wife</title>
+  <link rel="shortcut icon" type="imagex/png" href="img/me_and_her.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="main-content">
+    <div class="heart-container"></div>
+    <div class="container">
+      <h1 class="titulo">Motivos que me fizeram me <br>apaixonar por você</h1>
+      <div class="slider">
+        <button class="btn" onclick="voltar()">❮</button>
+        <div class="slide-conteudo">
+          <img id="imagem" src="img/mylove2.PNG" alt="Imagem do slide">
+          <p id="mensagem">A tua companhia no Discord. Amo ouvir a tua voz, ela me prende de um jeito que eu nem percebo
+            o tempo passar. E toda vez que você abre a webcam, eu me perco… paro tudo só para te admirar, como se
+            naquele instante nada mais importasse além de você. Você não vê, mas eu fico com um sorriso grande olhando
+          </p>
+        </div>
+        <button class="btn" onclick="avancar()">❯</button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <img src="img/me_and_her.png" alt="Imagem do footer">
+      <div class="btn-container">
+        <button id="btn-cupom" class="footer-btn">🎁 Clique aqui</button>
+        <button id="btn-extra" class="footer-btn">🎁 Clique aqui</button>
+      </div>
+    </footer>
+  </div>
+
+  <div id="cupom-container" style="display: none;">
+    <h1 style="font-size: 2vh; color: #7D2E2E;">VOCÊ GANHOU UM CUPOM ILIMITADO!</h1>
+    <img src="img/freekisscupom.png" alt="Cupom Especial" class="cupom-img">
+    <button id="coletar-cupom" class="footer-btn">Coletar</button>
+  </div>
+
+  <div id="cupom-container-extra" style="display: none;">
+    <h1 style="font-size: 2vh; color: #7D2E2E;">Depois de assinar, não tem volta.</h1>
+    <img src="img/certidao.jpg" alt="Cupom Especial" class="cupom-img">
+    <button id="coletar-cupom-extra" class="footer-btn">Coletar</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
